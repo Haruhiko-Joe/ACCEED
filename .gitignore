@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+/.vscode/settings.json
+vite.config.*.timestamp-*
+
+# runtime output
+log/
+__pycache__/

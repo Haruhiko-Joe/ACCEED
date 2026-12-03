@@ -1,0 +1,29 @@
+{
+  "name": "acceed-doc",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "start": "tsx src/server.ts & cd web && pnpm dev",
+    "typecheck": "tsc && pnpm -C web exec vue-tsc -b"
+  },
+  "author": "Haruhiko-Joe",
+  "packageManager": "pnpm@12.5.1",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.335",
+    "@anthropic-ai/sdk": "^1.16.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@openai/codex": "^0.173.0",
+    "@openai/codex-sdk": "^0.173.0",
+    "dotenv": "^18.0.10",
+    "ignore": "^7.0.17",
+    "openai": "^7.68.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
